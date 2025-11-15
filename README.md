@@ -1,0 +1,2 @@
+# MythAI
+Mytholgy exploring AI
